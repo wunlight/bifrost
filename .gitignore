@@ -1,0 +1,21 @@
+# Binary hasil build
+/bin/
+/server
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test dan coverage
+*.test
+*.out
+coverage.html
+
+# Dependensi vendor (jika kamu tidak memakai vendor/, biarkan baris ini)
+/vendor/
+
+# Environment dan secret, JANGAN pernah di-commit
+.env
+.env.*
+!.env.example
